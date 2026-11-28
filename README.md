@@ -1,0 +1,1 @@
+# SCTEC-Projeto-Avaliativo-Suporte-TI

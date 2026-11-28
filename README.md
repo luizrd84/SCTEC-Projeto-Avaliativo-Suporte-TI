@@ -2,7 +2,6 @@
 ## REGISTRO COMPLETO DA ABA ATENDIMENTO (MARKDOWN)
 
 **Integrantes / Autor:** Luiz Ricardo Dias
-
 **Serviço Afetado:** API REST Backend — Módulo de Empréstimos e Renovação (`biblioteca-api`)  
 **Número do Chamado:** INC-2026-0884  
 **Data do Atendimento:** 28/11/2026  
